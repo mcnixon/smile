@@ -250,7 +250,7 @@ class EOS:
             T_out = np.ones_like(logPgrid)*logTsurf
             step = logPgrid[1] - logPgrid[0]
 
-            if self.pt == 'file':
+            if self.pt == 'file' and self.component != 'mgpv':
                 PT_file = np.loadtxt(self.pt_file)
                 logPfile = np.log10(PT_file[:,0])
                 logTfile = np.log10(PT_file[:,1])
