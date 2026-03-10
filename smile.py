@@ -45,7 +45,7 @@ def find_silicate_phase(P,T):
     T: temperature in K (float)
     '''
 
-    P_GPa *= 1e-9 #convert to GPa
+    P_GPa = P*1e-9 #convert to GPa
 
     if P_GPa > 112.5 + 7e-3*T:
         return "postperovskite"
