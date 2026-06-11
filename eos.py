@@ -153,37 +153,37 @@ class EOS:
 
     def get_S(self,logP,logT):
         if self.component2 is not None:
-            return self.S_interp(np.c_[logP,logT])
+            return self.S_interp(np.c_[logP,logT])[0]
         else:
             return None
-        
+
     def get_S2(self,logP,logT):
         if self.component2 is not None:
-            return self.S_interp2(np.c_[logP,logT])
+            return self.S_interp2(np.c_[logP,logT])[0]
         else:
             return None
 
     def get_dlogS_dlogP(self,logP,logT):
         if self.component2 is not None:
-            return self.dlogS_dlogP_interp(np.c_[logP,logT])
+            return self.dlogS_dlogP_interp(np.c_[logP,logT])[0]
         else:
             return None
-        
+
     def get_dlogS_dlogP2(self,logP,logT):
         if self.component2 is not None:
-            return self.dlogS_dlogP_interp2(np.c_[logP,logT])
+            return self.dlogS_dlogP_interp2(np.c_[logP,logT])[0]
         else:
             return None
 
     def get_dlogS_dlogT(self,logP,logT):
         if self.component2 is not None:
-            return self.dlogS_dlogT_interp(np.c_[logP,logT])
+            return self.dlogS_dlogT_interp(np.c_[logP,logT])[0]
         else:
             return None
-        
+
     def get_dlogS_dlogT2(self,logP,logT):
         if self.component2 is not None:
-            return self.dlogS_dlogT_interp2(np.c_[logP,logT])
+            return self.dlogS_dlogT_interp2(np.c_[logP,logT])[0]
         else:
             return None
             
@@ -196,7 +196,7 @@ class EOS:
 
     def get_gradient(self,logP,logT):
         '''Find nearest adiabatic gradient'''
-        return self.grad_interp(np.c_[logP,logT])
+        return self.grad_interp(np.c_[logP,logT])[0]
 
     def get_density(self,logP,logT):
         '''Find nearest density'''
